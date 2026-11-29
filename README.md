@@ -29,6 +29,16 @@
 
 ## 安装
 
+### 方式一：本地部署包（不用联网拉 GitHub）
+
+```bash
+tar -xzf ufwui-v1.0.0.tar.gz
+cd ufwui-v1.0.0
+bash install.sh
+```
+
+### 方式二：从 GitHub 拉取
+
 ```bash
 git clone https://github.com/David-Li-y6n/ufwui.git
 cd ufwui
