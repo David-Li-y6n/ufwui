@@ -1,0 +1,15 @@
+[Unit]
+Description=ufwui domain watcher - sync ufw rules from DNS
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/opt/ufwui/.venv/bin/python /opt/ufwui/ufwui.py --watcher
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
